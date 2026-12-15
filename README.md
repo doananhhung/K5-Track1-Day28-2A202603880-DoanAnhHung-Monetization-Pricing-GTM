@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đoàn Anh Hùng
+- Mã học viên: 2A202603880
+- Lớp: L3Track1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh hoặc Giám đốc tuyển sinh trả từ túi ngân sách nhân sự ca tối (18.000.000đ/tháng), theo đơn vị cuộc hội thoại tư vấn hoàn thành (Usage, không tính 30% ca chuyển người).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí đủ 4 lớp chia cho 2.100 cuộc hoàn thành là 1.821đ/cuộc (Biến thể A), giá bán 5.500đ/cuộc (trong hành lang sàn 5.462đ – trần nhân công 6.000đ) cho biên lãi gộp 66,9% (sau chia 30% đối tác còn 52,7%) và ngưỡng sống còn containment ≥ 57,9% so với eval 70,0%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp khách đúng pain moment 20h30–22h30 qua đúng 1 kênh Partner-led (EduManager có sẵn 1.200 trung tâm, thoát vùng chết 444,2 USD/tháng); họ tin nhờ chỉ trả lời từ tài liệu duyệt, QA 5%, kill-switch 1 phút, DPA không huấn luyện lại mô hình và bộ bằng chứng minh bạch (2 đã có, 4 có deadline trước 05/01/2027).
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Nguyễn Quang Hiệp (bạn cùng lớp — đã xem và đồng xác nhận 3 câu hỏi từ phiên AI đọc mù)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Mục 2 ghi "Eval hiện tại: 70,0%" nhưng Mục 4 lại ghi "Còn thiếu: Eval 100 ca" (có mâu thuẫn không?), và báo cáo tháng chỉ ghi 1.350 cuộc tối trong khi tổng là 2.100 cuộc hoàn thành? | Ghi rõ ở ô 2 "tự xong (containment)" và "Eval hiện tại: 70,0% (chạy thử)"; sửa ô 4 thành "Eval 100 ca bịa" để tách rõ phần thiếu là bộ kiểm thử lỗi bịa; sửa báo cáo tháng thành "2.100 cuộc tự xong (1.350 ngoài giờ <1 phút)". |
+| "444,2 USD thuộc vùng chết" và cặp số CAC (92,7 triệu vs 25 triệu) tính theo tháng hay năm, cho 1 khách hay cả 15 khách? | Bổ sung rõ đơn vị "444,2 USD/tháng/khách", "Ngân sách CAC: 92.719.296 đ/khách (12 tháng lãi gộp)" và "Chi phí thật: 25.000.000 đ/khách". |
+| Cụm "4 lớp, Biến thể A" và "Sàn: 5.462 đ" là ký hiệu nội bộ, người ngoài không hiểu Biến thể A là gì và ngưỡng 57,9% đã tính phần chia 30% đối tác chưa? | Thay "4 lớp, Biến thể A" bằng "(API, retry, hạ tầng, QA; khách nhận ca chuyển, chia 2.100 job)", bổ sung "Sàn: 5.462 đ (3×)" và chú thích rõ ngưỡng "≥ 57,9% (trước chia đối tác)". |
